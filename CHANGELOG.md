@@ -4,6 +4,11 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.62] - 2026-12-17
+
+### Changed
+- The runtime image moves to static-server 0.1.16 (Go 1.26.12); the build's dev tooling moves past the vite advisory GHSA-p4f5-76q4-ffq7, which changes VitePress's inline theme script, so its hash in the image's Content-Security-Policy is updated.
+
 ## [0.0.61] - 2026-12-12
 
 - The head advertises the platform's updates feed (RSS, JSON Feed and Atom) on every page (FU-0188).
