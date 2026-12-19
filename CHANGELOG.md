@@ -4,6 +4,12 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.63] - 2026-12-19
+
+### Changed
+
+- Published from the GitHub organisation `meddleware-hq`: the repository moved, so the release signature, provenance and registry namespace follow. No code change.
+
 ## [0.0.62] - 2026-12-17
 
 ### Changed
