@@ -72,7 +72,7 @@ change"; update them when the model is re-priced.
 
 ## Deploy
 
-Image → `quay.io/meddleware-org/docs-site`. Wired into the cluster via `config/images.yaml` +
+Image → `quay.io/meddleware/docs-site`. Wired into the cluster via `config/images.yaml` +
 `post-bootstrap/docs-site/` (ingress `docs.meddleware.co.uk`) in the platform workspace, then a Cloudflare
 Tunnel public hostname. See the platform repo's `docs/images/IMAGES.md` and
 `docs/networking/CLOUDFLARE.md`.

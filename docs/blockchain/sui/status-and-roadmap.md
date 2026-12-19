@@ -68,7 +68,7 @@ blob, confirm its SHA-256 matches, and verify the signature over the blob's byte
 #### The signer's address
 
 A signature proves "signed by this key", so the check is only as strong as an address you got from somewhere other than the roadmap page. This
-page is that second source; the same address is in the [content hub's README](https://github.com/meddleware-org/content-hub-service#the-roadmap-snapshot-signer)
+page is that second source; the same address is in the [content hub's README](https://github.com/meddleware-hq/content-hub-service#the-roadmap-snapshot-signer)
 on GitHub. Compare all three.
 
 | Network | Signer address | Since |
