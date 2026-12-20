@@ -4,6 +4,12 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.65] - 2026-12-20
+
+### Changed
+
+- The site header's GitHub link points at `meddleware-hq`: `@meddleware/vitepress-theme` moves to 0.0.12.
+
 ## [0.0.64] - 2026-12-20
 
 ### Changed

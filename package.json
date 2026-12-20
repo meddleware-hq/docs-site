@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/docs-site",
-  "version": "0.0.64",
+  "version": "0.0.65",
   "description": "Meddleware developer tools documentation site (docs.meddleware.co.uk) — VitePress. Blockchain-agnostic with Sui as the first active chain.",
   "homepage": "https://docs.meddleware.co.uk/",
   "author": "Meddleware <dev@meddleware.co.uk>",
@@ -47,7 +47,7 @@
     "@meddleware/design-tokens": "^0.1.17",
     "@meddleware/sealed-storage-client": "^0.0.30",
     "@meddleware/ui": "^0.1.50",
-    "@meddleware/vitepress-theme": "^0.0.11"
+    "@meddleware/vitepress-theme": "^0.0.12"
   },
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
