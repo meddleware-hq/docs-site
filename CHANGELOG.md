@@ -4,6 +4,12 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+## [0.0.64] - 2026-12-20
+
+### Changed
+
+- The on-chain documentation pages are generated from the newest `@meddleware/access-gate-sui`, `sealed-storage-sui` and `token-issuance-template-sui`, so their "Canonical source" links point at the `meddleware-hq` repositories instead of the old owner.
+
 ## [0.0.63] - 2026-12-19
 
 ### Changed
