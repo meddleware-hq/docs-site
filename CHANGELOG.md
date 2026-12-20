@@ -2,7 +2,12 @@
 
 All notable changes to `@meddleware/docs` are documented here.
 
-## [Unreleased]
+## [0.0.66] - 2026-12-20
+
+### Changed
+
+- Platform packages moved to their latest releases (`@meddleware/access-gate-client` 0.0.20, `@meddleware/design-tokens` 0.1.19, `@meddleware/sealed-storage-client` 0.0.33, `@meddleware/ui` 0.1.52, `@meddleware/vitepress-theme` 0.0.13, `@meddleware/access-gate-gateway-client` 0.0.28, `@meddleware/frontend-config` 0.0.24, `@meddleware/walrus-storage-client` 0.0.42).
+- The browser-test workflow is read from `meddleware-hq/web-foundation` (the foundation packages moved into that one repository).
 
 ## [0.0.65] - 2026-12-20
 
