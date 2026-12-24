@@ -60,6 +60,7 @@ const sidebar: DefaultTheme.Sidebar = {
         { text: 'What Meddleware is', link: '/start/' },
         { text: 'How we treat your data', link: '/start/your-data' },
         { text: 'Leaving with your data', link: '/start/leaving' },
+        { text: 'Getting help', link: '/start/help' },
       ],
     },
   ],
