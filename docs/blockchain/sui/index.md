@@ -24,8 +24,8 @@ connection.
 ## How they fit together
 
 [Sealed Storage](/blockchain/sui/sealed-storage/) stores its encrypted files on Walrus and can use an
-[Access Gate](/blockchain/sui/access-gate/) pass as the key that opens them. Walrus uploads through Meddleware's relay can be
-gated by a pass too. The [Treasury](/blockchain/sui/treasury/) shows the money side of Access Gate. See
+[Access Gate](/blockchain/sui/access-gate/) pass as the key that opens them. Both storage tools upload through Meddleware's Walrus
+relay, paid from your own wallet, and the relay is gated by an upload pass. The [Treasury](/blockchain/sui/treasury/) shows the money side of Access Gate. See
 **[How the tools fit together](/blockchain/sui/architecture)**.
 
 ## Apps

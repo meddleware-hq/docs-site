@@ -26,14 +26,19 @@ The Encrypt tab has three steps: **Policy**, **Details** and **Confirm**.
    Choose **Next**.
 3. **Confirm.** The summary shows the policy, its settings, the file and, for a gate, the address that receives the gate's
    payments (the gate owner), so you can see whose pass holders will be able to open the file. It also says how long the encrypted file
-   is stored on Walrus. Choose **Encrypt & store**.
+   is stored on Walrus.
 
-The file is encrypted in your browser and the encrypted bytes are uploaded to Walrus. You then see:
+   Below the summary the page says what storing costs. You pay it from your wallet: gas and the upload relay's fee in SUI, the storage in
+   WAL, and one use of your upload pass (see [Fees](/blockchain/sui/fees)). If you have no pass, the **Access pass required** card shows
+   its price and who receives it; choose **Purchase access** and approve in your wallet first. Then choose **Encrypt & store**.
+
+The file is encrypted in your browser, and the encrypted bytes are stored on Walrus through Meddleware's upload relay. Your wallet asks you
+to approve each step: spending one use of the pass, registering the storage, and certifying it. You then see:
 
 - The **manifest**, labelled "Manifest - save this; it is required to decrypt (it holds no secrets)". Choose **Download manifest** to save
   it as a `.seal.json` file.
 - How long the file is kept: "Stored on Walrus through epoch (n)". After that the file is gone, although the key servers and the manifest
-  still work. To keep it longer, extend the `Blob` object that was sent to your wallet in
+  still work. To keep it longer, extend the `Blob` object your wallet registered (it is yours) in
   [Walrus Storage](/blockchain/sui/walrus-storage/walkthrough#extend-a-blob) (My Blobs) before then.
 
 ::: tip Choose the policy deliberately

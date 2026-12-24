@@ -39,7 +39,7 @@ Keep the manifest safe. Anyone who has it can try to open the file, but only if 
 
 | Limit | Value |
 | --- | --- |
-| Encrypted file size | about 10 MiB by default (the public Walrus publisher's limit) |
+| Encrypted file size | about 10 MiB by default (your browser holds the file, its encrypted copy and the encoded pieces at once) |
 | Time stored on Walrus | the number of epochs stated at the Confirm step (default 5), then the encrypted file is gone unless you extend it |
 | Key servers needed to open a file | a threshold of the committee, for example 2 of 3 (default 2) |
 | Label length of a published discovery pointer | 256 characters |
@@ -62,6 +62,8 @@ The contract's own documentation is imported from its package: the [on-chain ove
 | Message | What it means and what to do |
 | --- | --- |
 | Connect a Sui wallet to encrypt and decrypt sealed content. | Press **Connect wallet**. |
+| Storing needs a relay pass. Get one above, then try again. | Buy an upload pass with **Purchase access** at the Confirm step (or in Walrus Storage), then choose **Encrypt & store** again. |
+| The encrypted file is (n) bytes; this tool stores at most (m) bytes. | Choose a smaller file. |
 | Sealed Storage is not available on (network): no sealed_storage deployment is recorded for it. | The tool is not deployed on the network you chose. Switch to a network where it is. |
 | A warning at the top of the tool saying Sealed Storage is not available or not configured here | Sealing is switched off on this network for a reason you cannot change. Try again later; see the [status page](/blockchain/sui/status-and-roadmap). |
 | Choose a file to encrypt. | Pick a file in the **Details** step. |

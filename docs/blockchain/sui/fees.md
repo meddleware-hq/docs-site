@@ -28,7 +28,7 @@ Meddleware receives these at the **platform treasury**, whose address and balanc
 | **Airdrop commission** | the commission a sale at the gate's price would pay | When a gate owner gives passes away from a paid gate |
 | **Token issuance fee** | 2 SUI, once per coin | In the transaction that publishes a new coin with [Token Issuance](/blockchain/sui/token-issuance/) |
 | **Upload relay fee** | 0.0001 SUI plus 1 MIST (0.000000001 SUI) per KiB of the *encoded* file, which Walrus makes several times the file size plus a fixed overhead. In practice about 0.00016 SUI for a small file, 0.00021 SUI for 10 MiB and 0.0006 SUI for 100 MiB. The app will not pay more than 0.005 SUI | With each upload through Meddleware's Walrus relay |
-| **Upload pass for Meddleware's relay** | 0.005 SUI for 10 uploads (0.0005 SUI an upload), soulbound | When you buy a pass in [Walrus Storage](/blockchain/sui/walrus-storage/) |
+| **Upload pass for Meddleware's relay** | 0.005 SUI for 10 uploads (0.0005 SUI an upload), soulbound | When you buy a pass in [Walrus Storage](/blockchain/sui/walrus-storage/) or [Sealed Storage](/blockchain/sui/sealed-storage/) |
 
 The pass price goes to Meddleware in full: the relay's pass is sold by the platform, so both the gate owner's share and the platform's commission
 are Meddleware's. On a gate that someone else owns, only the commission goes to Meddleware and the rest goes to that gate's payment recipient.
@@ -60,8 +60,9 @@ Making a coin needs your wallet to allow up to 1.5 SUI of gas as a budget. That 
 ## Things with no fee
 
 - Reading anything: the [Treasury](/blockchain/sui/treasury/), the [dashboard](/blockchain/sui/dashboard), [status](/blockchain/sui/status-and-roadmap) and these docs.
-- Sealing and opening files in [Sealed Storage](/blockchain/sui/sealed-storage/): no Meddleware fee, and signing the message is free. Only publishing a
-  discovery pointer costs gas.
+- Sealing and opening files in [Sealed Storage](/blockchain/sui/sealed-storage/): no Meddleware fee for the encryption, and signing the
+  message is free. Storing the encrypted file costs what any upload costs (the relay fee, a use of the upload pass, gas and WAL above),
+  and publishing a discovery pointer costs gas.
 - Creating a paid gate (apart from gas).
 - Transfers of a coin made with Token Issuance: your coin never charges fees on its own transfers.
 - Signing a message to prove you hold a pass.
@@ -71,6 +72,7 @@ Making a coin needs your wallet to allow up to 1.5 SUI of gas as a budget. That 
 | Tool | Where |
 | --- | --- |
 | Walrus Storage | The **Estimated cost** line on the review step; the **Access pass required** card for the pass price and who receives what |
+| Sealed Storage | The note on what storing costs at the **Confirm** step; the **Access pass required** card when you have no upload pass |
 | Access Gate | The price field's hint (free-gate fee, minimum price); the airdrop field's hint (commission) |
 | Token Issuance | The **Review** card |
 | Any tool | The summary your wallet shows before you approve |

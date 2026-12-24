@@ -50,9 +50,12 @@ keep it. See the [reference](/blockchain/sui/sealed-storage/reference#the-manife
 ## What it costs and what the limits are
 
 - Meddleware charges **no fee** for sealing or opening. Signing the message is free.
-- The app stores the encrypted file on Walrus for you through a public Walrus publisher, so you need no WAL. Check the **Confirm** step: it
-  states how many epochs the file is stored for (the default is 5). After that the file is gone, even though the key servers still work.
-  To keep it longer, extend the blob you now own in [Walrus Storage](/blockchain/sui/walrus-storage/walkthrough#extend-a-blob).
+- Storing is paid from **your own wallet**, the same way as in [Walrus Storage](/blockchain/sui/walrus-storage/): your wallet registers
+  the encrypted file on Walrus (so the `Blob` object is yours), pays the network gas and the upload relay's small fee in SUI, and pays the
+  storage itself in **WAL**, so your wallet needs some WAL as well as SUI. Meddleware's relay needs an **upload pass**; one upload spends
+  one use of it, and the Confirm step offers to buy a pass if you have none. The amounts are on the [Fees](/blockchain/sui/fees) page.
+- Check the **Confirm** step: it states how many epochs the file is stored for (the default is 5). After that the file is gone, even though
+  the key servers still work. To keep it longer, extend the blob you own in [Walrus Storage](/blockchain/sui/walrus-storage/walkthrough#extend-a-blob).
 - The default size limit is about **10 MiB** per file.
 - Publishing a discovery pointer (optional, for pass-gated content) is a normal transaction and costs gas.
 

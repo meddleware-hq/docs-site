@@ -4,6 +4,7 @@ All notable changes to `@meddleware/docs` are documented here.
 
 ## [Unreleased]
 
+- Sealed Storage (workspace FU-0246): storing is paid from your own wallet through Meddleware's Walrus upload relay (SUI for gas and the relay fee, WAL for the storage, one use of an upload pass), not by a publisher; the overview, walkthrough, reference (two new messages) and the Fees page say so, and the size limit's reason is the browser's memory. Release with sealed-storage-ui 0.0.63's deployment.
 - CI: the green-CI read is pinned to the web-foundation commit that refuses a tag on a commit that is not on main, even when the CI fallback would pass (workspace FU-0361).
 - Dependencies: an override gives postcss-html (stylelint's HTML/Vue syntax, development only) htmlparser2 ^12, so domutils is 4.1.2 and the high advisories of 2026-12-24 no longer fail the audit.
 
