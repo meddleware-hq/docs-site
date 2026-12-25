@@ -2,6 +2,10 @@
 
 All notable changes to `@meddleware/docs` are documented here.
 
+## [0.0.69] - 2026-12-25
+
+- Dependencies: @meddleware/sealed-storage-client ^0.0.34 and @meddleware/walrus-storage-client ^0.0.43 (the current releases; no API change).
+
 ## [0.0.68] - 2026-12-24
 
 - Sealed Storage (workspace FU-0246): storing is paid from your own wallet through Meddleware's Walrus upload relay (SUI for gas and the relay fee, WAL for the storage, one use of an upload pass), not by a publisher; the overview, walkthrough, reference (two new messages) and the Fees page say so, and the size limit's reason is the browser's memory. Release with sealed-storage-ui 0.0.63's deployment.
