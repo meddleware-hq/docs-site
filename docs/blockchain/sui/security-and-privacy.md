@@ -71,8 +71,10 @@ networks can be reset and their tokens have no value, so do not rely on anything
 - **Encryption happens in your browser.** The plain file and the key never reach a Meddleware server. The encrypted bytes go to Walrus and are
   public; without the key they are meaningless.
 - **A committee of independent key servers** (the Seal service) holds the pieces of the key. A server releases its piece only if the on-chain policy
-  approves the person asking. A **threshold** of servers (for example 2 of 3) must agree to open a file. On testnet the key servers are run by Mysten
-  Labs. For mainnet the plan is three independent providers (Overclock, NodeInfra and H2O Nodes), any two of which are needed, so no single provider can
+  approves the person asking. A **threshold** of servers (for example 2 of 3) must agree to open a file. On testnet two of three are needed, and Mysten
+  Labs runs two of them, so on testnet Mysten Labs alone could decrypt; the third is a group of five organisations (Mysten Labs, NodeInfra, Ruby Nodes,
+  Overclock and Natsai) that acts as one server when three of the five agree (read from the chain on 2026-12-26). Seal nothing on testnet that matters.
+  For mainnet the plan is three independent providers (Overclock, NodeInfra and H2O Nodes), any two of which are needed, so no single provider can
   decrypt and one can be offline.
 - **If enough servers are unavailable, nobody can open the file** until they return. Your encrypted file and manifest are not affected.
 - **If a threshold of servers misbehaved together, they could decrypt.** That is the cost of not trusting one party. It is why they are
