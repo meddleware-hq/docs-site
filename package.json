@@ -127,7 +127,11 @@
       "otherIds": [
         {
           "id": "0xbc02c5722a12687bee72c284f4683ff50c063a29e1b44884316a02cc2fd6ecbb",
-          "reason": "the roadmap snapshot signer's wallet address (testnet): a key, not a deployment; the page that shows it is the second source for checking a signed roadmap"
+          "reason": "the first roadmap snapshot signer's wallet address (testnet): a key, not a deployment; the page that shows it is the second source for checking a signed roadmap"
+        },
+        {
+          "id": "0x29591c44d019b0fe390fef700af3145f4dcdda9f9e7cc00448ee14de7af837b7",
+          "reason": "the second roadmap snapshot signer's wallet address (testnet, from the 2026-12 rebuild): a key, not a deployment, shown on the same page"
         }
       ]
     }

@@ -73,7 +73,10 @@ on GitHub. Compare all three.
 
 | Network | Signer address | Since |
 | --- | --- | --- |
-| Sui testnet | `0xbc02c5722a12687bee72c284f4683ff50c063a29e1b44884316a02cc2fd6ecbb` | 2026-10-30 |
+| Sui testnet | `0xbc02c5722a12687bee72c284f4683ff50c063a29e1b44884316a02cc2fd6ecbb` | 2026-10-30, until the second key's first snapshot |
+| Sui testnet | `0x29591c44d019b0fe390fef700af3145f4dcdda9f9e7cc00448ee14de7af837b7` | published 2026-12-26; signs once the platform's server has been rebuilt |
+
+**Notice, 2026-12-26:** the testnet key is replaced as part of a planned rebuild of the server, not because of a leak. Snapshots signed by the first key stay valid.
 
 If the key is ever replaced (or may have leaked), the new address and a notice are added to this table and the README before the roadmap is signed with
 it; snapshots signed by an earlier key stay valid for that key, and a notice names any period to treat as unverified. The mainnet signer is added when the
