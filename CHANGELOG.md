@@ -2,7 +2,7 @@
 
 All notable changes to `@meddleware/docs` are documented here.
 
-## [Unreleased]
+## [0.0.70] - 2026-12-26
 
 - Status and roadmap: the second testnet snapshot signer (planned key replacement at the 2026-12 rebuild), with a notice. Release before the first snapshot signed with it.
 - Walrus Storage reference: the largest file through Meddleware's relay is 100 MB (100,000,000 bytes), not 100 MiB, and the message for a larger file is listed (workspace FU-0390). Release with walrus-storage-ui 0.1.87's deployment.
