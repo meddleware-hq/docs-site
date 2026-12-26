@@ -2,6 +2,10 @@
 
 All notable changes to `@meddleware/docs` are documented here.
 
+## [Unreleased]
+
+- Walrus Storage reference: the largest file through Meddleware's relay is 100 MB (100,000,000 bytes), not 100 MiB, and the message for a larger file is listed (workspace FU-0390). Release with walrus-storage-ui 0.1.87's deployment.
+
 ## [0.0.69] - 2026-12-25
 
 - Dependencies: @meddleware/sealed-storage-client ^0.0.34 and @meddleware/walrus-storage-client ^0.0.43 (the current releases; no API change).

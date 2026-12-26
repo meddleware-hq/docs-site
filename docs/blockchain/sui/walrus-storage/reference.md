@@ -16,7 +16,7 @@ describes testnet; [Getting started](/blockchain/sui/getting-started#where-the-t
 | Storage per upload or extension | 1 to 53 epochs |
 | Length of an epoch | 14 days on mainnet, one day on testnet; set by the Walrus network (`walrus info epoch`, read 2026-11-13) |
 | Longest a blob can be reserved ahead | 53 epochs from now, so a blob cannot be extended past that point until some epochs have passed |
-| Largest file through Meddleware's relay | 100 MiB (current default) |
+| Largest file through Meddleware's relay | 100 MB (100,000,000 bytes); a larger file is refused before anything is paid |
 | Relay fee ceiling the app will pay | 0.005 SUI per upload |
 | Who can read a blob | anyone who has its blob ID, unless you encrypted it |
 
@@ -57,6 +57,7 @@ needs; the ceiling above only stops a misbehaving relay from asking for more.
 | Checking the upload relay... | Wait: the relay is being checked. |
 | The relay settings are not valid, so uploads are unavailable | A site problem you cannot fix. Try again later; see the [status page](/blockchain/sui/status-and-roadmap). |
 | Choose a file first. | Pick a file in the **File** step. |
+| This file is too large for the relay | Meddleware's relay takes files up to 100 MB. Nothing was charged. Choose a smaller file, or split this one. |
 | You already have this blob | You own an identical file: extend it instead of paying twice. |
 | Failed: (reason) | Shown under a blob in **My Blobs** when an extension or certification did not go through. The reason is the wallet's or the network's own message. |
 
